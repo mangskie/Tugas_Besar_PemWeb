@@ -5,4 +5,13 @@ use CodeIgniter\Router\RouteCollection;
 /**
  * @var RouteCollection $routes
  */
-$routes->get('/', 'Home::index');
+$routes->get('/', 'Auth::index');
+$routes->get('/login', 'Auth::index');
+$routes->post('/auth/login', 'Auth::login');
+
+$routes->get('/register', 'Auth::registerForm');
+$routes->post('/auth/register', 'Auth::register');
+
+$routes->get('/logout', 'Auth::logout');
+
+
