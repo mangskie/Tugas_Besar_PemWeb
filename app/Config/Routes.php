@@ -5,4 +5,12 @@ use CodeIgniter\Router\RouteCollection;
 /**
  * @var RouteCollection $routes
  */
-$routes->get('/', 'Home::index');
+// routes/web.php
+
+$routes->get('/employee', 'Employee::index');
+$routes->get('/employee/create', 'Employee::create');
+$routes->post('/employee/store', 'Employee::store');
+$routes->get('/employee/edit/(:num)', 'Employee::edit/$1');
+$routes->post('/employee/update/(:num)', 'Employee::update/$1');
+$routes->get('/employee/delete/(:num)', 'Employee::delete/$1');
+
