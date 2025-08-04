@@ -37,8 +37,8 @@ class Auth extends BaseController
         $user = $userModel->where('email', $email)->first();
 
         if ($user && password_verify($password, $user['password'])) {
-            session()->set(['user_id' => $user['id'], 'username' => $user['username']]);
-            return redirect()->to('/dashboard')->with('success', 'Login berhasil');
+            session()->set(['user_id' => $user['id'], 'username' => $user['username'], 'isLoggedIn' => true]);
+            return redirect()->to('/employee')->with('success', 'Login berhasil');
         }
 
         return redirect()->to('/login')->with('error', 'Email atau password salah');

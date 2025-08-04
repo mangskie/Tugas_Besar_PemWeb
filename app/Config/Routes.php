@@ -7,12 +7,15 @@ use CodeIgniter\Router\RouteCollection;
  */
 // routes/web.php
 
-$routes->get('/employee', 'Employee::index');
-$routes->get('/employee/create', 'Employee::create');
-$routes->post('/employee/store', 'Employee::store');
-$routes->get('/employee/edit/(:num)', 'Employee::edit/$1');
-$routes->post('/employee/update/(:num)', 'Employee::update/$1');
-$routes->get('/employee/delete/(:num)', 'Employee::delete/$1');
+$routes->group('employee', ['filter' => 'auth'], function($routes) {
+    $routes->get('/', 'Employee::index');
+    $routes->get('create', 'Employee::create');
+    $routes->post('store', 'Employee::store');
+    $routes->get('edit/(:num)', 'Employee::edit/$1');
+    $routes->post('update/(:num)', 'Employee::update/$1');
+    $routes->get('delete/(:num)', 'Employee::delete/$1');
+});
+
 $routes->get('/', 'Auth::index');
 $routes->get('/login', 'Auth::index');
 $routes->post('/auth/login', 'Auth::login');
