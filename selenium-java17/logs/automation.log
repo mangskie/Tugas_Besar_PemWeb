@@ -1,0 +1,1336 @@
+2026-07-22 21:07:31 [main] INFO  utils.LoggerUtils - ExtentReports instance initialized
+2026-07-22 21:07:43 [main] INFO  utils.LoggerUtils - Navigated to https://opensource-demo.orangehrmlive.com
+2026-07-22 21:07:43 [main] INFO  utils.LoggerUtils - Starting test: Data driven login validation
+2026-07-22 21:07:43 [main] INFO  utils.LoggerUtils - Video recording started for test: Data driven login validation
+2026-07-22 21:07:43 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Data_driven_login_validation_FAIL_20260722_210743_639.png
+2026-07-22 21:07:44 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 21:07:44 [main] INFO  utils.LoggerUtils - Finished test: Data driven login validation
+2026-07-22 21:07:44 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 21:07:45 [main] INFO  utils.LoggerUtils - ExtentReports flushed and reports generated
+2026-07-22 21:07:45 [main] INFO  utils.LoggerUtils - ExtentReports instance initialized
+2026-07-22 21:07:51 [main] INFO  utils.LoggerUtils - Navigated to https://opensource-demo.orangehrmlive.com
+2026-07-22 21:07:51 [main] INFO  utils.LoggerUtils - Starting test: Valid login should navigate to dashboard
+2026-07-22 21:07:52 [main] INFO  utils.LoggerUtils - Video recording started for test: Valid login should navigate to dashboard
+2026-07-22 21:07:52 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 21:07:52 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_210752_632.png
+2026-07-22 21:07:53 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_210752_959.png
+2026-07-22 21:07:53 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 21:07:53 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_210753_093.png
+2026-07-22 21:07:53 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_210753_428.png
+2026-07-22 21:07:53 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_click_login_20260722_210753_518.png
+2026-07-22 21:07:53 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 21:07:53 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_210753_709.png
+2026-07-22 21:07:53 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 21:07:55 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_submit_20260722_210753_962.png
+2026-07-22 21:08:05 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Valid_login_should_navigate_to_dashboard_FAIL_20260722_210805_685.png
+2026-07-22 21:08:06 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 21:08:06 [main] INFO  utils.LoggerUtils - Finished test: Valid login should navigate to dashboard
+2026-07-22 21:08:06 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 21:08:13 [main] INFO  utils.LoggerUtils - Navigated to https://opensource-demo.orangehrmlive.com
+2026-07-22 21:08:13 [main] INFO  utils.LoggerUtils - Starting test: Invalid login should display error message
+2026-07-22 21:08:13 [main] INFO  utils.LoggerUtils - Video recording started for test: Invalid login should display error message
+2026-07-22 21:08:13 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 21:08:13 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_210813_862.png
+2026-07-22 21:08:14 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_210814_172.png
+2026-07-22 21:08:14 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 21:08:14 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_210814_298.png
+2026-07-22 21:08:14 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_210814_656.png
+2026-07-22 21:08:14 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_click_login_invalid_20260722_210814_750.png
+2026-07-22 21:08:14 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 21:08:15 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_210814_926.png
+2026-07-22 21:08:15 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 21:08:16 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_submit_invalid_20260722_210815_138.png
+2026-07-22 21:08:16 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Invalid_login_should_display_error_message_PASS_20260722_210816_330.png
+2026-07-22 21:08:16 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 21:08:16 [main] INFO  utils.LoggerUtils - Finished test: Invalid login should display error message
+2026-07-22 21:08:16 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 21:08:16 [main] INFO  utils.LoggerUtils - ExtentReports flushed and reports generated
+2026-07-22 21:09:12 [main] INFO  utils.LoggerUtils - ExtentReports instance initialized
+2026-07-22 21:09:25 [main] INFO  utils.LoggerUtils - Navigated to https://opensource-demo.orangehrmlive.com
+2026-07-22 21:09:25 [main] INFO  utils.LoggerUtils - Starting test: Data driven login validation
+2026-07-22 21:09:25 [main] INFO  utils.LoggerUtils - Video recording started for test: Data driven login validation
+2026-07-22 21:09:26 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Data_driven_login_validation_FAIL_20260722_210925_992.png
+2026-07-22 21:09:26 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 21:09:26 [main] INFO  utils.LoggerUtils - Finished test: Data driven login validation
+2026-07-22 21:09:27 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 21:09:27 [main] INFO  utils.LoggerUtils - ExtentReports flushed and reports generated
+2026-07-22 21:09:27 [main] INFO  utils.LoggerUtils - ExtentReports instance initialized
+2026-07-22 21:09:36 [main] INFO  utils.LoggerUtils - Navigated to https://opensource-demo.orangehrmlive.com
+2026-07-22 21:09:36 [main] INFO  utils.LoggerUtils - Starting test: Valid login should navigate to dashboard
+2026-07-22 21:09:36 [main] INFO  utils.LoggerUtils - Video recording started for test: Valid login should navigate to dashboard
+2026-07-22 21:09:37 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 21:09:37 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_210937_605.png
+2026-07-22 21:09:38 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_210938_111.png
+2026-07-22 21:09:38 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 21:09:38 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_210938_306.png
+2026-07-22 21:09:38 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_210938_782.png
+2026-07-22 21:09:39 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_click_login_20260722_210938_944.png
+2026-07-22 21:09:39 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 21:09:39 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_210939_179.png
+2026-07-22 21:09:39 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 21:09:40 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_submit_20260722_210939_501.png
+2026-07-22 21:09:51 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Valid_login_should_navigate_to_dashboard_FAIL_20260722_210951_579.png
+2026-07-22 21:09:52 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 21:09:52 [main] INFO  utils.LoggerUtils - Finished test: Valid login should navigate to dashboard
+2026-07-22 21:09:52 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 21:09:59 [main] INFO  utils.LoggerUtils - Navigated to https://opensource-demo.orangehrmlive.com
+2026-07-22 21:09:59 [main] INFO  utils.LoggerUtils - Starting test: Invalid login should display error message
+2026-07-22 21:09:59 [main] INFO  utils.LoggerUtils - Video recording started for test: Invalid login should display error message
+2026-07-22 21:10:00 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 21:10:00 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_211000_375.png
+2026-07-22 21:10:01 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_211000_973.png
+2026-07-22 21:10:01 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 21:10:01 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_211001_397.png
+2026-07-22 21:10:02 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_211001_923.png
+2026-07-22 21:10:02 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_click_login_invalid_20260722_211002_155.png
+2026-07-22 21:10:02 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 21:10:02 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_211002_560.png
+2026-07-22 21:10:03 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 21:10:04 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_submit_invalid_20260722_211003_085.png
+2026-07-22 21:10:04 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Invalid_login_should_display_error_message_PASS_20260722_211004_654.png
+2026-07-22 21:10:05 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 21:10:05 [main] INFO  utils.LoggerUtils - Finished test: Invalid login should display error message
+2026-07-22 21:10:05 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 21:10:05 [main] INFO  utils.LoggerUtils - ExtentReports flushed and reports generated
+2026-07-22 21:12:23 [main] INFO  utils.LoggerUtils - ExtentReports instance initialized
+2026-07-22 21:12:27 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 21:12:27 [main] INFO  utils.LoggerUtils - Starting test: Data driven login validation
+2026-07-22 21:12:28 [main] INFO  utils.LoggerUtils - Video recording started for test: Data driven login validation
+2026-07-22 21:12:28 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Data_driven_login_validation_FAIL_20260722_211228_052.png
+2026-07-22 21:12:28 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 21:12:28 [main] INFO  utils.LoggerUtils - Finished test: Data driven login validation
+2026-07-22 21:12:28 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 21:12:29 [main] INFO  utils.LoggerUtils - ExtentReports flushed and reports generated
+2026-07-22 21:12:29 [main] INFO  utils.LoggerUtils - ExtentReports instance initialized
+2026-07-22 21:12:31 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 21:12:31 [main] INFO  utils.LoggerUtils - Starting test: Valid login should navigate to dashboard
+2026-07-22 21:12:31 [main] INFO  utils.LoggerUtils - Video recording started for test: Valid login should navigate to dashboard
+2026-07-22 21:13:02 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Valid_login_should_navigate_to_dashboard_FAIL_20260722_211302_343.png
+2026-07-22 21:13:02 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 21:13:02 [main] INFO  utils.LoggerUtils - Finished test: Valid login should navigate to dashboard
+2026-07-22 21:13:03 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 21:13:05 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 21:13:05 [main] INFO  utils.LoggerUtils - Starting test: Invalid login should display error message
+2026-07-22 21:13:05 [main] INFO  utils.LoggerUtils - Video recording started for test: Invalid login should display error message
+2026-07-22 21:13:36 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Invalid_login_should_display_error_message_FAIL_20260722_211336_081.png
+2026-07-22 21:13:36 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 21:13:36 [main] INFO  utils.LoggerUtils - Finished test: Invalid login should display error message
+2026-07-22 21:13:36 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 21:13:36 [main] INFO  utils.LoggerUtils - ExtentReports flushed and reports generated
+2026-07-22 21:33:58 [main] INFO  utils.LoggerUtils - ExtentReports instance initialized
+2026-07-22 21:34:04 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 21:34:04 [main] INFO  utils.LoggerUtils - Starting test: Data driven login validation
+2026-07-22 21:34:04 [main] INFO  utils.LoggerUtils - Video recording started for test: Data driven login validation
+2026-07-22 21:34:05 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC01_20260722_213405_753.png
+2026-07-22 21:34:36 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Data_driven_login_validation_FAIL_20260722_213436_664.png
+2026-07-22 21:34:37 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 21:34:37 [main] INFO  utils.LoggerUtils - Finished test: Data driven login validation
+2026-07-22 21:34:37 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 21:34:38 [main] INFO  utils.LoggerUtils - ExtentReports flushed and reports generated
+2026-07-22 21:34:38 [main] INFO  utils.LoggerUtils - ExtentReports instance initialized
+2026-07-22 21:34:40 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 21:34:40 [main] INFO  utils.LoggerUtils - Starting test: Valid login should navigate to dashboard
+2026-07-22 21:34:40 [main] INFO  utils.LoggerUtils - Video recording started for test: Valid login should navigate to dashboard
+2026-07-22 21:35:11 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Valid_login_should_navigate_to_dashboard_FAIL_20260722_213511_268.png
+2026-07-22 21:35:11 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 21:35:11 [main] INFO  utils.LoggerUtils - Finished test: Valid login should navigate to dashboard
+2026-07-22 21:35:11 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 21:35:14 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 21:35:14 [main] INFO  utils.LoggerUtils - Starting test: Invalid login should display error message
+2026-07-22 21:35:14 [main] INFO  utils.LoggerUtils - Video recording started for test: Invalid login should display error message
+2026-07-22 21:35:45 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Invalid_login_should_display_error_message_FAIL_20260722_213545_249.png
+2026-07-22 21:35:45 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 21:35:45 [main] INFO  utils.LoggerUtils - Finished test: Invalid login should display error message
+2026-07-22 21:35:45 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 21:35:45 [main] INFO  utils.LoggerUtils - ExtentReports flushed and reports generated
+2026-07-22 21:35:57 [main] INFO  utils.LoggerUtils - ExtentReports instance initialized
+2026-07-22 21:36:02 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 21:36:02 [main] INFO  utils.LoggerUtils - Starting test: Data driven login validation
+2026-07-22 21:36:02 [main] INFO  utils.LoggerUtils - Video recording started for test: Data driven login validation
+2026-07-22 21:36:04 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC01_20260722_213604_022.png
+2026-07-22 21:36:34 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Data_driven_login_validation_FAIL_20260722_213634_874.png
+2026-07-22 21:36:35 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 21:36:35 [main] INFO  utils.LoggerUtils - Finished test: Data driven login validation
+2026-07-22 21:36:35 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 21:36:36 [main] INFO  utils.LoggerUtils - ExtentReports flushed and reports generated
+2026-07-22 21:36:36 [main] INFO  utils.LoggerUtils - ExtentReports instance initialized
+2026-07-22 21:36:39 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 21:36:39 [main] INFO  utils.LoggerUtils - Starting test: Valid login should navigate to dashboard
+2026-07-22 21:36:39 [main] INFO  utils.LoggerUtils - Video recording started for test: Valid login should navigate to dashboard
+2026-07-22 21:37:09 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Valid_login_should_navigate_to_dashboard_FAIL_20260722_213709_818.png
+2026-07-22 21:37:10 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 21:37:10 [main] INFO  utils.LoggerUtils - Finished test: Valid login should navigate to dashboard
+2026-07-22 21:37:10 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 21:37:13 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 21:37:13 [main] INFO  utils.LoggerUtils - Starting test: Invalid login should display error message
+2026-07-22 21:37:13 [main] INFO  utils.LoggerUtils - Video recording started for test: Invalid login should display error message
+2026-07-22 21:37:43 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Invalid_login_should_display_error_message_FAIL_20260722_213743_880.png
+2026-07-22 21:37:44 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 21:37:44 [main] INFO  utils.LoggerUtils - Finished test: Invalid login should display error message
+2026-07-22 21:37:44 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 21:37:44 [main] INFO  utils.LoggerUtils - ExtentReports flushed and reports generated
+2026-07-22 22:36:00 [main] INFO  utils.LoggerUtils - ExtentReports instance initialized
+2026-07-22 22:36:36 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 22:36:36 [main] INFO  utils.LoggerUtils - Starting test: Data driven login validation
+2026-07-22 22:36:37 [main] INFO  utils.LoggerUtils - Video recording started for test: Data driven login validation
+2026-07-22 22:37:05 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC01_20260722_223704_394.png
+2026-07-22 22:37:10 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:37:10 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_223710_148.png
+2026-07-22 22:37:13 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_223713_363.png
+2026-07-22 22:37:14 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:37:14 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_223714_065.png
+2026-07-22 22:37:15 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_223715_256.png
+2026-07-22 22:37:15 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:37:15 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_223715_732.png
+2026-07-22 22:37:17 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_223717_048.png
+2026-07-22 22:37:17 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:37:18 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_223717_708.png
+2026-07-22 22:37:26 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:37:30 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:37:30 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_223730_460.png
+2026-07-22 22:37:33 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_223732_710.png
+2026-07-22 22:37:33 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:37:33 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_223733_468.png
+2026-07-22 22:37:36 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_223735_950.png
+2026-07-22 22:37:37 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:37:37 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_223737_008.png
+2026-07-22 22:37:43 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:37:44 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC01_20260722_223743_999.png
+2026-07-22 22:37:47 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC02_20260722_223746_820.png
+2026-07-22 22:37:47 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:37:47 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_223747_150.png
+2026-07-22 22:37:48 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_223748_246.png
+2026-07-22 22:37:48 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:37:48 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_223748_702.png
+2026-07-22 22:37:50 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_223750_097.png
+2026-07-22 22:37:50 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:37:50 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_223750_528.png
+2026-07-22 22:37:55 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:37:55 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC02_20260722_223755_226.png
+2026-07-22 22:37:59 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC03_20260722_223759_549.png
+2026-07-22 22:37:59 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:38:00 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_223759_995.png
+2026-07-22 22:38:01 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_223801_125.png
+2026-07-22 22:38:01 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:38:01 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_223801_410.png
+2026-07-22 22:38:02 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_223801_998.png
+2026-07-22 22:38:02 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:38:02 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_223802_439.png
+2026-07-22 22:38:05 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:38:05 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC03_20260722_223805_264.png
+2026-07-22 22:38:07 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC04_20260722_223807_024.png
+2026-07-22 22:38:07 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:38:07 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_223807_278.png
+2026-07-22 22:38:08 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_223807_834.png
+2026-07-22 22:38:08 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:38:08 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_223808_121.png
+2026-07-22 22:38:08 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_223808_779.png
+2026-07-22 22:38:09 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:38:09 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_223809_194.png
+2026-07-22 22:38:09 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:38:10 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC04_20260722_223809_922.png
+2026-07-22 22:38:17 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC05_20260722_223815_354.png
+2026-07-22 22:38:17 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:38:17 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_223817_586.png
+2026-07-22 22:38:18 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_223818_229.png
+2026-07-22 22:38:18 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:38:18 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_223818_509.png
+2026-07-22 22:38:19 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_223819_007.png
+2026-07-22 22:38:19 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:38:19 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_223819_399.png
+2026-07-22 22:38:19 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:38:20 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC05_20260722_223819_942.png
+2026-07-22 22:38:23 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC05_20260722_223822_927.png
+2026-07-22 22:38:23 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:38:23 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_223823_237.png
+2026-07-22 22:38:24 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_223823_953.png
+2026-07-22 22:38:24 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:38:24 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_223824_236.png
+2026-07-22 22:38:25 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_223824_864.png
+2026-07-22 22:38:25 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:38:25 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_223825_269.png
+2026-07-22 22:38:25 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:38:26 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC05_20260722_223825_738.png
+2026-07-22 22:38:26 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Data_driven_login_validation_PASS_20260722_223826_397.png
+2026-07-22 22:38:27 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 22:38:27 [main] INFO  utils.LoggerUtils - Finished test: Data driven login validation
+2026-07-22 22:38:31 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 22:38:33 [main] INFO  utils.LoggerUtils - ExtentReports flushed and reports generated
+2026-07-22 22:38:33 [main] INFO  utils.LoggerUtils - ExtentReports instance initialized
+2026-07-22 22:38:42 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 22:38:42 [main] INFO  utils.LoggerUtils - Starting test: Valid login should navigate to employee listing
+2026-07-22 22:38:42 [main] INFO  utils.LoggerUtils - Video recording started for test: Valid login should navigate to employee listing
+2026-07-22 22:38:45 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:38:45 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_223845_071.png
+2026-07-22 22:38:46 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_223846_264.png
+2026-07-22 22:38:46 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:38:46 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_223846_597.png
+2026-07-22 22:38:47 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_223847_615.png
+2026-07-22 22:38:47 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:38:48 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_223847_881.png
+2026-07-22 22:38:49 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_223849_425.png
+2026-07-22 22:38:50 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:38:50 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_223850_050.png
+2026-07-22 22:38:53 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:38:54 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:38:54 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_223854_180.png
+2026-07-22 22:38:55 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_223855_648.png
+2026-07-22 22:38:56 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:38:56 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_223856_144.png
+2026-07-22 22:38:57 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_223857_188.png
+2026-07-22 22:38:57 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_click_login_20260722_223857_463.png
+2026-07-22 22:38:57 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:38:58 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_223857_952.png
+2026-07-22 22:39:00 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Valid_login_should_navigate_to_employee_listing_FAIL_20260722_223859_961.png
+2026-07-22 22:39:00 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 22:39:00 [main] INFO  utils.LoggerUtils - Finished test: Valid login should navigate to employee listing
+2026-07-22 22:39:03 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 22:39:08 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 22:39:08 [main] INFO  utils.LoggerUtils - Starting test: Invalid login should display error message
+2026-07-22 22:39:08 [main] INFO  utils.LoggerUtils - Video recording started for test: Invalid login should display error message
+2026-07-22 22:39:08 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:39:09 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_223908_958.png
+2026-07-22 22:39:10 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_223910_617.png
+2026-07-22 22:39:11 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:39:11 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_223911_110.png
+2026-07-22 22:39:12 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_223912_012.png
+2026-07-22 22:39:12 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_click_login_invalid_20260722_223912_237.png
+2026-07-22 22:39:12 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:39:12 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_223912_672.png
+2026-07-22 22:39:16 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:39:17 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_submit_invalid_20260722_223916_657.png
+2026-07-22 22:39:17 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Invalid_login_should_display_error_message_PASS_20260722_223917_459.png
+2026-07-22 22:39:18 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 22:39:18 [main] INFO  utils.LoggerUtils - Finished test: Invalid login should display error message
+2026-07-22 22:39:19 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 22:39:19 [main] INFO  utils.LoggerUtils - ExtentReports flushed and reports generated
+2026-07-22 22:39:39 [main] INFO  utils.LoggerUtils - ExtentReports instance initialized
+2026-07-22 22:39:48 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 22:39:48 [main] INFO  utils.LoggerUtils - Starting test: Data driven login validation
+2026-07-22 22:39:49 [main] INFO  utils.LoggerUtils - Video recording started for test: Data driven login validation
+2026-07-22 22:39:52 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC01_20260722_223952_221.png
+2026-07-22 22:39:53 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:39:54 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_223953_954.png
+2026-07-22 22:39:54 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_223954_616.png
+2026-07-22 22:39:54 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:39:55 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_223954_918.png
+2026-07-22 22:39:56 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_223955_793.png
+2026-07-22 22:39:56 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:39:56 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_223956_208.png
+2026-07-22 22:39:57 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_223956_838.png
+2026-07-22 22:39:57 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:39:57 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_223957_275.png
+2026-07-22 22:40:01 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:40:07 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:40:07 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224007_607.png
+2026-07-22 22:40:08 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224008_607.png
+2026-07-22 22:40:08 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:40:09 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224008_947.png
+2026-07-22 22:40:09 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224009_754.png
+2026-07-22 22:40:10 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:40:10 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_224010_340.png
+2026-07-22 22:40:14 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:40:14 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC01_20260722_224014_239.png
+2026-07-22 22:40:16 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC02_20260722_224016_478.png
+2026-07-22 22:40:16 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:40:16 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224016_829.png
+2026-07-22 22:40:17 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224017_464.png
+2026-07-22 22:40:17 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:40:17 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224017_729.png
+2026-07-22 22:40:18 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224018_221.png
+2026-07-22 22:40:18 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:40:18 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_224018_569.png
+2026-07-22 22:40:21 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:40:21 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC02_20260722_224021_245.png
+2026-07-22 22:40:23 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC03_20260722_224022_909.png
+2026-07-22 22:40:23 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:40:23 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224023_215.png
+2026-07-22 22:40:24 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224024_024.png
+2026-07-22 22:40:24 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:40:24 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224024_264.png
+2026-07-22 22:40:24 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224024_759.png
+2026-07-22 22:40:25 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:40:25 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_224025_090.png
+2026-07-22 22:40:27 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:40:28 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC03_20260722_224027_716.png
+2026-07-22 22:40:29 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC04_20260722_224029_462.png
+2026-07-22 22:40:29 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:40:29 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224029_790.png
+2026-07-22 22:40:30 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224030_291.png
+2026-07-22 22:40:30 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:40:30 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224030_565.png
+2026-07-22 22:40:31 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224031_248.png
+2026-07-22 22:40:31 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:40:31 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_224031_566.png
+2026-07-22 22:40:31 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:40:32 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC04_20260722_224031_938.png
+2026-07-22 22:40:34 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC05_20260722_224033_946.png
+2026-07-22 22:40:34 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:40:34 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224034_692.png
+2026-07-22 22:40:35 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224035_270.png
+2026-07-22 22:40:35 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:40:35 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224035_538.png
+2026-07-22 22:40:36 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224036_142.png
+2026-07-22 22:40:36 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:40:36 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_224036_489.png
+2026-07-22 22:40:36 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:40:37 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC05_20260722_224036_853.png
+2026-07-22 22:40:39 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC05_20260722_224039_513.png
+2026-07-22 22:40:39 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:40:39 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224039_821.png
+2026-07-22 22:40:40 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224040_528.png
+2026-07-22 22:40:40 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:40:41 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224040_862.png
+2026-07-22 22:40:41 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224041_599.png
+2026-07-22 22:40:42 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:40:42 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_224042_052.png
+2026-07-22 22:40:42 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:40:42 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC05_20260722_224042_500.png
+2026-07-22 22:40:43 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Data_driven_login_validation_PASS_20260722_224043_006.png
+2026-07-22 22:40:43 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 22:40:43 [main] INFO  utils.LoggerUtils - Finished test: Data driven login validation
+2026-07-22 22:40:46 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 22:40:47 [main] INFO  utils.LoggerUtils - ExtentReports flushed and reports generated
+2026-07-22 22:40:47 [main] INFO  utils.LoggerUtils - ExtentReports instance initialized
+2026-07-22 22:40:51 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 22:40:51 [main] INFO  utils.LoggerUtils - Starting test: Valid login should navigate to employee listing
+2026-07-22 22:40:51 [main] INFO  utils.LoggerUtils - Video recording started for test: Valid login should navigate to employee listing
+2026-07-22 22:40:53 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:40:53 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224053_747.png
+2026-07-22 22:40:54 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224054_473.png
+2026-07-22 22:40:54 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:40:54 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224054_787.png
+2026-07-22 22:40:55 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224055_565.png
+2026-07-22 22:40:55 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:40:56 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224055_835.png
+2026-07-22 22:40:56 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224056_528.png
+2026-07-22 22:40:56 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:40:57 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_224056_940.png
+2026-07-22 22:41:00 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:41:00 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:41:00 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224100_546.png
+2026-07-22 22:41:02 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224101_851.png
+2026-07-22 22:41:02 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:41:02 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224102_145.png
+2026-07-22 22:41:03 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224102_843.png
+2026-07-22 22:41:03 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_click_login_20260722_224103_076.png
+2026-07-22 22:41:03 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:41:03 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_224103_410.png
+2026-07-22 22:41:05 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Valid_login_should_navigate_to_employee_listing_FAIL_20260722_224105_117.png
+2026-07-22 22:41:06 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 22:41:06 [main] INFO  utils.LoggerUtils - Finished test: Valid login should navigate to employee listing
+2026-07-22 22:41:08 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 22:41:13 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 22:41:13 [main] INFO  utils.LoggerUtils - Starting test: Invalid login should display error message
+2026-07-22 22:41:13 [main] INFO  utils.LoggerUtils - Video recording started for test: Invalid login should display error message
+2026-07-22 22:41:13 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:41:14 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224113_921.png
+2026-07-22 22:41:14 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224114_665.png
+2026-07-22 22:41:14 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:41:15 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224114_975.png
+2026-07-22 22:41:16 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224115_922.png
+2026-07-22 22:41:16 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_click_login_invalid_20260722_224116_164.png
+2026-07-22 22:41:16 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:41:16 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_224116_716.png
+2026-07-22 22:41:20 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:41:20 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_submit_invalid_20260722_224120_281.png
+2026-07-22 22:41:21 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Invalid_login_should_display_error_message_PASS_20260722_224121_130.png
+2026-07-22 22:41:21 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 22:41:21 [main] INFO  utils.LoggerUtils - Finished test: Invalid login should display error message
+2026-07-22 22:41:22 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 22:41:22 [main] INFO  utils.LoggerUtils - ExtentReports flushed and reports generated
+2026-07-22 22:41:36 [main] INFO  utils.LoggerUtils - ExtentReports instance initialized
+2026-07-22 22:41:41 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 22:41:41 [main] INFO  utils.LoggerUtils - Starting test: Data driven login validation
+2026-07-22 22:41:42 [main] INFO  utils.LoggerUtils - Video recording started for test: Data driven login validation
+2026-07-22 22:41:43 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC01_20260722_224143_714.png
+2026-07-22 22:41:45 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:41:45 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224145_164.png
+2026-07-22 22:41:45 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224145_757.png
+2026-07-22 22:41:46 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:41:46 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224146_056.png
+2026-07-22 22:41:46 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224146_508.png
+2026-07-22 22:41:46 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:41:46 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224146_750.png
+2026-07-22 22:41:47 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224147_228.png
+2026-07-22 22:41:47 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:41:47 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_224147_560.png
+2026-07-22 22:41:49 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:41:50 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:41:50 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224150_704.png
+2026-07-22 22:41:51 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224151_239.png
+2026-07-22 22:41:51 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:41:51 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224151_477.png
+2026-07-22 22:41:52 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224152_000.png
+2026-07-22 22:41:52 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:41:52 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_224152_330.png
+2026-07-22 22:41:55 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:41:56 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC01_20260722_224155_872.png
+2026-07-22 22:41:57 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC02_20260722_224157_528.png
+2026-07-22 22:41:57 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:41:57 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224157_802.png
+2026-07-22 22:41:58 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224158_401.png
+2026-07-22 22:41:58 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:41:58 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224158_678.png
+2026-07-22 22:41:59 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224159_265.png
+2026-07-22 22:41:59 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:41:59 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_224159_598.png
+2026-07-22 22:42:01 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:42:01 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC02_20260722_224201_478.png
+2026-07-22 22:42:03 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC03_20260722_224202_987.png
+2026-07-22 22:42:03 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:42:03 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224203_285.png
+2026-07-22 22:42:03 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224203_708.png
+2026-07-22 22:42:03 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:42:04 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224203_946.png
+2026-07-22 22:42:04 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224204_312.png
+2026-07-22 22:42:04 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:42:04 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_224204_597.png
+2026-07-22 22:42:06 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:42:06 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC03_20260722_224206_224.png
+2026-07-22 22:42:07 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC04_20260722_224207_697.png
+2026-07-22 22:42:07 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:42:08 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224207_964.png
+2026-07-22 22:42:08 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224208_358.png
+2026-07-22 22:42:08 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:42:08 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224208_597.png
+2026-07-22 22:42:09 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224208_941.png
+2026-07-22 22:42:09 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:42:09 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_224209_224.png
+2026-07-22 22:42:09 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:42:09 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC04_20260722_224209_506.png
+2026-07-22 22:42:11 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC05_20260722_224211_163.png
+2026-07-22 22:42:11 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:42:11 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224211_417.png
+2026-07-22 22:42:12 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224211_843.png
+2026-07-22 22:42:12 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:42:12 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224212_065.png
+2026-07-22 22:42:12 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224212_387.png
+2026-07-22 22:42:12 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:42:12 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_224212_616.png
+2026-07-22 22:42:12 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:42:13 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC05_20260722_224212_972.png
+2026-07-22 22:42:14 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC05_20260722_224214_759.png
+2026-07-22 22:42:15 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:42:15 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224215_046.png
+2026-07-22 22:42:15 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224215_516.png
+2026-07-22 22:42:15 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:42:15 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224215_725.png
+2026-07-22 22:42:16 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224216_158.png
+2026-07-22 22:42:16 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:42:16 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_224216_397.png
+2026-07-22 22:42:16 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:42:16 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC05_20260722_224216_662.png
+2026-07-22 22:42:17 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Data_driven_login_validation_PASS_20260722_224217_060.png
+2026-07-22 22:42:17 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 22:42:17 [main] INFO  utils.LoggerUtils - Finished test: Data driven login validation
+2026-07-22 22:42:18 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 22:42:19 [main] INFO  utils.LoggerUtils - ExtentReports flushed and reports generated
+2026-07-22 22:42:19 [main] INFO  utils.LoggerUtils - ExtentReports instance initialized
+2026-07-22 22:42:21 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 22:42:21 [main] INFO  utils.LoggerUtils - Starting test: Valid login should navigate to employee listing
+2026-07-22 22:42:22 [main] INFO  utils.LoggerUtils - Video recording started for test: Valid login should navigate to employee listing
+2026-07-22 22:42:23 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:42:23 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224223_496.png
+2026-07-22 22:42:24 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224224_010.png
+2026-07-22 22:42:24 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:42:24 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224224_277.png
+2026-07-22 22:42:24 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224224_728.png
+2026-07-22 22:42:24 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:42:25 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224224_941.png
+2026-07-22 22:42:25 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224225_324.png
+2026-07-22 22:42:25 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:42:25 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_224225_630.png
+2026-07-22 22:42:27 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:42:27 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:42:28 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224227_751.png
+2026-07-22 22:42:28 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224228_427.png
+2026-07-22 22:42:28 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:42:28 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224228_643.png
+2026-07-22 22:42:29 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224228_998.png
+2026-07-22 22:42:29 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_click_login_20260722_224229_156.png
+2026-07-22 22:42:29 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:42:29 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_224229_412.png
+2026-07-22 22:42:30 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Valid_login_should_navigate_to_employee_listing_FAIL_20260722_224230_814.png
+2026-07-22 22:42:31 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 22:42:31 [main] INFO  utils.LoggerUtils - Finished test: Valid login should navigate to employee listing
+2026-07-22 22:42:31 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 22:42:34 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 22:42:34 [main] INFO  utils.LoggerUtils - Starting test: Invalid login should display error message
+2026-07-22 22:42:34 [main] INFO  utils.LoggerUtils - Video recording started for test: Invalid login should display error message
+2026-07-22 22:42:34 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:42:34 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224234_410.png
+2026-07-22 22:42:35 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224235_046.png
+2026-07-22 22:42:35 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:42:35 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_224235_312.png
+2026-07-22 22:42:35 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_224235_788.png
+2026-07-22 22:42:36 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_click_login_invalid_20260722_224235_970.png
+2026-07-22 22:42:36 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:42:36 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_224236_236.png
+2026-07-22 22:42:38 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:42:38 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_submit_invalid_20260722_224238_101.png
+2026-07-22 22:42:38 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Invalid_login_should_display_error_message_PASS_20260722_224238_611.png
+2026-07-22 22:42:38 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 22:42:38 [main] INFO  utils.LoggerUtils - Finished test: Invalid login should display error message
+2026-07-22 22:42:39 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 22:42:39 [main] INFO  utils.LoggerUtils - ExtentReports flushed and reports generated
+2026-07-22 22:51:00 [main] INFO  utils.LoggerUtils - ExtentReports instance initialized
+2026-07-22 22:51:13 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 22:51:13 [main] INFO  utils.LoggerUtils - Starting test: Data driven login validation
+2026-07-22 22:51:13 [main] INFO  utils.LoggerUtils - Video recording started for test: Data driven login validation
+2026-07-22 22:51:15 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC01_20260722_225115_340.png
+2026-07-22 22:51:17 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:51:17 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225117_069.png
+2026-07-22 22:51:17 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225117_613.png
+2026-07-22 22:51:18 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:51:18 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225118_076.png
+2026-07-22 22:51:19 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225119_000.png
+2026-07-22 22:51:19 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:51:19 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225119_411.png
+2026-07-22 22:51:20 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225120_047.png
+2026-07-22 22:51:20 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:51:20 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_225120_425.png
+2026-07-22 22:51:22 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:51:25 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:51:26 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225125_878.png
+2026-07-22 22:51:27 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225127_000.png
+2026-07-22 22:51:27 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:51:27 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225127_312.png
+2026-07-22 22:51:28 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225127_901.png
+2026-07-22 22:51:28 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:51:28 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_225128_322.png
+2026-07-22 22:51:30 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:51:30 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC01_20260722_225130_647.png
+2026-07-22 22:51:32 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC02_20260722_225131_926.png
+2026-07-22 22:51:32 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:51:32 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225132_182.png
+2026-07-22 22:51:32 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225132_628.png
+2026-07-22 22:51:32 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:51:32 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225132_850.png
+2026-07-22 22:51:33 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225133_299.png
+2026-07-22 22:51:33 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:51:33 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_225133_618.png
+2026-07-22 22:51:35 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:51:35 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC02_20260722_225135_358.png
+2026-07-22 22:51:56 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Data_driven_login_validation_FAIL_20260722_225156_037.png
+2026-07-22 22:51:56 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 22:51:56 [main] INFO  utils.LoggerUtils - Finished test: Data driven login validation
+2026-07-22 22:51:56 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 22:51:57 [main] INFO  utils.LoggerUtils - ExtentReports flushed and reports generated
+2026-07-22 22:51:57 [main] INFO  utils.LoggerUtils - ExtentReports instance initialized
+2026-07-22 22:52:00 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 22:52:00 [main] INFO  utils.LoggerUtils - Starting test: Valid login should navigate to employee listing
+2026-07-22 22:52:00 [main] INFO  utils.LoggerUtils - Video recording started for test: Valid login should navigate to employee listing
+2026-07-22 22:52:02 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:52:02 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225202_169.png
+2026-07-22 22:52:02 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225202_667.png
+2026-07-22 22:52:02 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:52:03 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225202_915.png
+2026-07-22 22:52:03 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225203_466.png
+2026-07-22 22:52:03 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:52:03 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225203_742.png
+2026-07-22 22:52:04 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225204_223.png
+2026-07-22 22:52:04 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:52:04 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_225204_506.png
+2026-07-22 22:52:06 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:52:07 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:52:07 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225207_463.png
+2026-07-22 22:52:08 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225208_215.png
+2026-07-22 22:52:08 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:52:08 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225208_449.png
+2026-07-22 22:52:09 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225208_880.png
+2026-07-22 22:52:09 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_click_login_20260722_225209_047.png
+2026-07-22 22:52:09 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:52:09 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_225209_255.png
+2026-07-22 22:52:11 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:52:11 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_submit_20260722_225211_077.png
+2026-07-22 22:52:11 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Valid_login_should_navigate_to_employee_listing_PASS_20260722_225211_676.png
+2026-07-22 22:52:12 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 22:52:12 [main] INFO  utils.LoggerUtils - Finished test: Valid login should navigate to employee listing
+2026-07-22 22:52:12 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 22:52:15 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 22:52:15 [main] INFO  utils.LoggerUtils - Starting test: Invalid login should display error message
+2026-07-22 22:52:15 [main] INFO  utils.LoggerUtils - Video recording started for test: Invalid login should display error message
+2026-07-22 22:52:15 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:52:15 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225215_865.png
+2026-07-22 22:52:16 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225216_338.png
+2026-07-22 22:52:16 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:52:16 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225216_574.png
+2026-07-22 22:52:17 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225216_950.png
+2026-07-22 22:52:17 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_click_login_invalid_20260722_225217_141.png
+2026-07-22 22:52:17 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:52:17 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_225217_441.png
+2026-07-22 22:52:19 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:52:19 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_submit_invalid_20260722_225219_195.png
+2026-07-22 22:52:39 [main] INFO  utils.LoggerUtils - Saved screenshot: c:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Invalid_login_should_display_error_message_FAIL_20260722_225239_676.png
+2026-07-22 22:52:39 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 22:52:39 [main] INFO  utils.LoggerUtils - Finished test: Invalid login should display error message
+2026-07-22 22:52:40 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 22:52:40 [main] INFO  utils.LoggerUtils - ExtentReports flushed and reports generated
+2026-07-22 22:55:18 [main] INFO  utils.LoggerUtils - ExtentReports instance initialized
+2026-07-22 22:55:23 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 22:55:23 [main] INFO  utils.LoggerUtils - Starting test: Data driven login validation
+2026-07-22 22:55:24 [main] INFO  utils.LoggerUtils - Video recording started for test: Data driven login validation
+2026-07-22 22:55:26 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC01_20260722_225525_877.png
+2026-07-22 22:55:27 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:55:27 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225527_739.png
+2026-07-22 22:55:28 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225528_402.png
+2026-07-22 22:55:28 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:55:28 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225528_658.png
+2026-07-22 22:55:29 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225529_160.png
+2026-07-22 22:55:29 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:55:29 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225529_418.png
+2026-07-22 22:55:29 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225529_818.png
+2026-07-22 22:55:30 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:55:30 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_225530_124.png
+2026-07-22 22:55:32 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:55:33 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:55:33 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225533_576.png
+2026-07-22 22:55:34 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225534_147.png
+2026-07-22 22:55:34 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:55:34 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225534_367.png
+2026-07-22 22:55:34 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225534_737.png
+2026-07-22 22:55:35 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:55:35 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_225535_004.png
+2026-07-22 22:55:37 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:55:37 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC01_20260722_225537_288.png
+2026-07-22 22:55:39 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC02_20260722_225539_489.png
+2026-07-22 22:55:39 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:55:40 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225539_960.png
+2026-07-22 22:55:41 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225541_058.png
+2026-07-22 22:55:41 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:55:41 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225541_434.png
+2026-07-22 22:55:42 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225542_648.png
+2026-07-22 22:55:43 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:55:43 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_225543_206.png
+2026-07-22 22:55:46 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:55:46 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC02_20260722_225546_113.png
+2026-07-22 22:56:06 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Data_driven_login_validation_FAIL_20260722_225606_699.png
+2026-07-22 22:56:07 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 22:56:07 [main] INFO  utils.LoggerUtils - Finished test: Data driven login validation
+2026-07-22 22:56:07 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 22:56:08 [main] INFO  utils.LoggerUtils - ExtentReports flushed and reports generated
+2026-07-22 22:56:08 [main] INFO  utils.LoggerUtils - ExtentReports instance initialized
+2026-07-22 22:56:11 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 22:56:11 [main] INFO  utils.LoggerUtils - Starting test: Valid login should navigate to employee listing
+2026-07-22 22:56:11 [main] INFO  utils.LoggerUtils - Video recording started for test: Valid login should navigate to employee listing
+2026-07-22 22:56:13 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:56:13 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225613_004.png
+2026-07-22 22:56:13 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225613_730.png
+2026-07-22 22:56:14 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:56:14 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225614_121.png
+2026-07-22 22:56:14 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225614_706.png
+2026-07-22 22:56:14 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:56:15 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225614_959.png
+2026-07-22 22:56:15 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225615_447.png
+2026-07-22 22:56:15 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:56:15 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_225615_736.png
+2026-07-22 22:56:17 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:56:19 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:56:19 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225619_120.png
+2026-07-22 22:56:19 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225619_856.png
+2026-07-22 22:56:20 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:56:20 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225620_047.png
+2026-07-22 22:56:20 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225620_490.png
+2026-07-22 22:56:20 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_click_login_20260722_225620_669.png
+2026-07-22 22:56:20 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:56:21 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_225620_921.png
+2026-07-22 22:56:23 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:56:23 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_submit_20260722_225623_386.png
+2026-07-22 22:56:24 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Valid_login_should_navigate_to_employee_listing_PASS_20260722_225624_325.png
+2026-07-22 22:56:24 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 22:56:24 [main] INFO  utils.LoggerUtils - Finished test: Valid login should navigate to employee listing
+2026-07-22 22:56:25 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 22:56:28 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 22:56:28 [main] INFO  utils.LoggerUtils - Starting test: Invalid login should display error message
+2026-07-22 22:56:28 [main] INFO  utils.LoggerUtils - Video recording started for test: Invalid login should display error message
+2026-07-22 22:56:28 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:56:29 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225628_993.png
+2026-07-22 22:56:30 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225629_926.png
+2026-07-22 22:56:30 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:56:30 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225630_148.png
+2026-07-22 22:56:30 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225630_633.png
+2026-07-22 22:56:30 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_click_login_invalid_20260722_225630_825.png
+2026-07-22 22:56:31 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:56:31 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_225631_105.png
+2026-07-22 22:56:32 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:56:33 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_submit_invalid_20260722_225632_843.png
+2026-07-22 22:56:53 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Invalid_login_should_display_error_message_FAIL_20260722_225653_430.png
+2026-07-22 22:56:53 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 22:56:53 [main] INFO  utils.LoggerUtils - Finished test: Invalid login should display error message
+2026-07-22 22:56:54 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 22:56:54 [main] INFO  utils.LoggerUtils - ExtentReports flushed and reports generated
+2026-07-22 22:57:07 [main] INFO  utils.LoggerUtils - ExtentReports instance initialized
+2026-07-22 22:57:11 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 22:57:11 [main] INFO  utils.LoggerUtils - Starting test: Data driven login validation
+2026-07-22 22:57:12 [main] INFO  utils.LoggerUtils - Video recording started for test: Data driven login validation
+2026-07-22 22:57:13 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC01_20260722_225713_411.png
+2026-07-22 22:57:15 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:57:15 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225715_669.png
+2026-07-22 22:57:16 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225716_214.png
+2026-07-22 22:57:16 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:57:16 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225716_472.png
+2026-07-22 22:57:17 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225716_868.png
+2026-07-22 22:57:17 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:57:17 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225717_095.png
+2026-07-22 22:57:17 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225717_657.png
+2026-07-22 22:57:18 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:57:18 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_225718_007.png
+2026-07-22 22:57:20 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:57:21 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:57:21 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225721_541.png
+2026-07-22 22:57:22 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225722_289.png
+2026-07-22 22:57:22 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:57:22 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225722_569.png
+2026-07-22 22:57:23 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225723_297.png
+2026-07-22 22:57:23 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:57:24 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_225723_841.png
+2026-07-22 22:57:28 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:57:28 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC01_20260722_225728_309.png
+2026-07-22 22:57:30 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC02_20260722_225730_452.png
+2026-07-22 22:57:30 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:57:31 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225730_870.png
+2026-07-22 22:57:32 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225731_897.png
+2026-07-22 22:57:32 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:57:32 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225732_168.png
+2026-07-22 22:57:33 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225733_017.png
+2026-07-22 22:57:33 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:57:33 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_225733_379.png
+2026-07-22 22:57:35 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:57:36 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC02_20260722_225735_848.png
+2026-07-22 22:57:56 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Data_driven_login_validation_FAIL_20260722_225756_435.png
+2026-07-22 22:57:57 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 22:57:57 [main] INFO  utils.LoggerUtils - Finished test: Data driven login validation
+2026-07-22 22:57:57 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 22:57:58 [main] INFO  utils.LoggerUtils - ExtentReports flushed and reports generated
+2026-07-22 22:57:58 [main] INFO  utils.LoggerUtils - ExtentReports instance initialized
+2026-07-22 22:58:02 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 22:58:02 [main] INFO  utils.LoggerUtils - Starting test: Valid login should navigate to employee listing
+2026-07-22 22:58:02 [main] INFO  utils.LoggerUtils - Video recording started for test: Valid login should navigate to employee listing
+2026-07-22 22:58:05 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:58:05 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225805_203.png
+2026-07-22 22:58:06 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225805_892.png
+2026-07-22 22:58:06 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:58:06 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225806_290.png
+2026-07-22 22:58:07 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225807_050.png
+2026-07-22 22:58:07 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:58:07 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225807_349.png
+2026-07-22 22:58:08 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225808_243.png
+2026-07-22 22:58:08 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:58:08 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_225808_724.png
+2026-07-22 22:58:11 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:58:15 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:58:15 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225815_273.png
+2026-07-22 22:58:17 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225816_857.png
+2026-07-22 22:58:17 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:58:17 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225817_247.png
+2026-07-22 22:58:18 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225818_289.png
+2026-07-22 22:58:18 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_click_login_20260722_225818_502.png
+2026-07-22 22:58:19 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:58:19 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_225819_142.png
+2026-07-22 22:58:22 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:58:23 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_submit_20260722_225822_902.png
+2026-07-22 22:58:23 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Valid_login_should_navigate_to_employee_listing_PASS_20260722_225823_671.png
+2026-07-22 22:58:24 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 22:58:24 [main] INFO  utils.LoggerUtils - Finished test: Valid login should navigate to employee listing
+2026-07-22 22:58:25 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 22:58:25 [main] INFO  utils.LoggerUtils - ExtentReports instance initialized
+2026-07-22 22:58:29 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 22:58:29 [main] INFO  utils.LoggerUtils - Starting test: Invalid login should display error message
+2026-07-22 22:58:29 [main] INFO  utils.LoggerUtils - Video recording started for test: Invalid login should display error message
+2026-07-22 22:58:29 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:58:29 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225829_684.png
+2026-07-22 22:58:30 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225830_590.png
+2026-07-22 22:58:30 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:58:31 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225830_901.png
+2026-07-22 22:58:31 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225831_468.png
+2026-07-22 22:58:31 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_click_login_invalid_20260722_225831_690.png
+2026-07-22 22:58:32 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:58:33 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_225832_813.png
+2026-07-22 22:58:38 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:58:38 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 22:58:38 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_submit_invalid_20260722_225838_279.png
+2026-07-22 22:58:39 [main] INFO  utils.LoggerUtils - Starting test: Data driven login validation
+2026-07-22 22:58:39 [main] INFO  utils.LoggerUtils - Video recording started for test: Data driven login validation
+2026-07-22 22:58:43 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC01_20260722_225843_477.png
+2026-07-22 22:58:46 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:58:46 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225846_548.png
+2026-07-22 22:58:48 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225848_013.png
+2026-07-22 22:58:48 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:58:48 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225848_591.png
+2026-07-22 22:58:50 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225849_745.png
+2026-07-22 22:58:50 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:58:50 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225850_135.png
+2026-07-22 22:58:51 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225850_946.png
+2026-07-22 22:58:51 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:58:51 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_225851_683.png
+2026-07-22 22:59:00 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:59:00 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Invalid_login_should_display_error_message_FAIL_20260722_225900_210.png
+2026-07-22 22:59:02 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 22:59:02 [main] INFO  utils.LoggerUtils - Finished test: Invalid login should display error message
+2026-07-22 22:59:04 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:59:04 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225904_056.png
+2026-07-22 22:59:05 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225904_917.png
+2026-07-22 22:59:05 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:59:05 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225905_275.png
+2026-07-22 22:59:06 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225905_985.png
+2026-07-22 22:59:06 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Data_driven_login_validation_FAIL_20260722_225906_205.png
+2026-07-22 22:59:06 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 22:59:06 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 22:59:06 [main] INFO  utils.LoggerUtils - Finished test: Data driven login validation
+2026-07-22 22:59:06 [main] INFO  utils.LoggerUtils - ExtentReports flushed and reports generated
+2026-07-22 22:59:07 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 22:59:08 [main] INFO  utils.LoggerUtils - ExtentReports flushed and reports generated
+2026-07-22 22:59:08 [main] INFO  utils.LoggerUtils - ExtentReports instance initialized
+2026-07-22 22:59:11 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 22:59:11 [main] INFO  utils.LoggerUtils - Starting test: Valid login should navigate to employee listing
+2026-07-22 22:59:11 [main] INFO  utils.LoggerUtils - Video recording started for test: Valid login should navigate to employee listing
+2026-07-22 22:59:13 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:59:13 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225913_453.png
+2026-07-22 22:59:14 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225914_090.png
+2026-07-22 22:59:14 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:59:14 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225914_345.png
+2026-07-22 22:59:15 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225914_848.png
+2026-07-22 22:59:15 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:59:15 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225915_138.png
+2026-07-22 22:59:15 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225915_766.png
+2026-07-22 22:59:16 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:59:16 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_225916_115.png
+2026-07-22 22:59:18 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:59:19 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:59:19 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225919_482.png
+2026-07-22 22:59:20 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225920_079.png
+2026-07-22 22:59:20 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:59:20 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225920_348.png
+2026-07-22 22:59:20 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225920_782.png
+2026-07-22 22:59:21 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_click_login_20260722_225920_949.png
+2026-07-22 22:59:21 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Valid_login_should_navigate_to_employee_listing_FAIL_20260722_225921_068.png
+2026-07-22 22:59:21 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 22:59:21 [main] INFO  utils.LoggerUtils - Finished test: Valid login should navigate to employee listing
+2026-07-22 22:59:21 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 22:59:24 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 22:59:24 [main] INFO  utils.LoggerUtils - Starting test: Invalid login should display error message
+2026-07-22 22:59:24 [main] INFO  utils.LoggerUtils - Video recording started for test: Invalid login should display error message
+2026-07-22 22:59:24 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:59:24 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225924_261.png
+2026-07-22 22:59:25 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225924_965.png
+2026-07-22 22:59:25 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:59:25 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225925_231.png
+2026-07-22 22:59:26 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225925_876.png
+2026-07-22 22:59:26 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_click_login_invalid_20260722_225926_057.png
+2026-07-22 22:59:26 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Invalid_login_should_display_error_message_FAIL_20260722_225926_179.png
+2026-07-22 22:59:26 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 22:59:26 [main] INFO  utils.LoggerUtils - Finished test: Invalid login should display error message
+2026-07-22 22:59:26 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 22:59:26 [main] INFO  utils.LoggerUtils - ExtentReports flushed and reports generated
+2026-07-22 22:59:42 [main] INFO  utils.LoggerUtils - ExtentReports instance initialized
+2026-07-22 22:59:47 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 22:59:47 [main] INFO  utils.LoggerUtils - Starting test: Data driven login validation
+2026-07-22 22:59:47 [main] INFO  utils.LoggerUtils - Video recording started for test: Data driven login validation
+2026-07-22 22:59:49 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC01_20260722_225949_284.png
+2026-07-22 22:59:50 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:59:50 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225950_792.png
+2026-07-22 22:59:51 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225951_390.png
+2026-07-22 22:59:51 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:59:51 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225951_671.png
+2026-07-22 22:59:52 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225952_207.png
+2026-07-22 22:59:52 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:59:52 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225952_592.png
+2026-07-22 22:59:53 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225953_268.png
+2026-07-22 22:59:53 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 22:59:53 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_225953_633.png
+2026-07-22 22:59:55 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 22:59:56 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:59:57 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225956_868.png
+2026-07-22 22:59:57 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225957_375.png
+2026-07-22 22:59:57 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 22:59:57 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_225957_617.png
+2026-07-22 22:59:58 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_225958_145.png
+2026-07-22 23:00:08 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 23:00:08 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_230008_562.png
+2026-07-22 23:00:10 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 23:00:10 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC01_20260722_230010_492.png
+2026-07-22 23:00:11 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC02_20260722_230011_769.png
+2026-07-22 23:00:12 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:00:12 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_230012_037.png
+2026-07-22 23:00:12 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_230012_489.png
+2026-07-22 23:00:12 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:00:12 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_230012_713.png
+2026-07-22 23:00:13 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_230013_103.png
+2026-07-22 23:00:23 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 23:00:23 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_230023_451.png
+2026-07-22 23:00:24 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 23:00:25 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC02_20260722_230024_957.png
+2026-07-22 23:00:26 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC03_20260722_230026_547.png
+2026-07-22 23:00:26 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:00:26 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_230026_836.png
+2026-07-22 23:00:27 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_230027_427.png
+2026-07-22 23:00:27 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:00:27 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_230027_666.png
+2026-07-22 23:00:28 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_230028_128.png
+2026-07-22 23:00:38 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 23:00:38 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_230038_512.png
+2026-07-22 23:00:39 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 23:00:40 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC03_20260722_230039_972.png
+2026-07-22 23:00:41 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC04_20260722_230041_386.png
+2026-07-22 23:00:41 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:00:41 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_230041_632.png
+2026-07-22 23:00:42 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_230041_985.png
+2026-07-22 23:00:42 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:00:42 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_230042_204.png
+2026-07-22 23:00:42 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_230042_569.png
+2026-07-22 23:00:52 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 23:00:52 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_230052_874.png
+2026-07-22 23:00:53 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 23:00:53 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC04_20260722_230053_156.png
+2026-07-22 23:00:54 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC05_20260722_230054_698.png
+2026-07-22 23:00:54 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:00:55 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_230054_996.png
+2026-07-22 23:00:55 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_230055_702.png
+2026-07-22 23:00:55 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:00:56 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_230055_981.png
+2026-07-22 23:00:56 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_230056_385.png
+2026-07-22 23:01:06 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 23:01:06 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_230106_734.png
+2026-07-22 23:01:06 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 23:01:07 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC05_20260722_230106_984.png
+2026-07-22 23:01:08 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC05_20260722_230108_483.png
+2026-07-22 23:01:08 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:01:08 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_230108_773.png
+2026-07-22 23:01:09 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_230109_202.png
+2026-07-22 23:01:09 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:01:09 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_230109_499.png
+2026-07-22 23:01:10 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_230109_884.png
+2026-07-22 23:01:20 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 23:01:20 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_230120_329.png
+2026-07-22 23:01:20 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 23:01:21 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC05_20260722_230120_719.png
+2026-07-22 23:01:21 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Data_driven_login_validation_PASS_20260722_230121_134.png
+2026-07-22 23:01:22 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 23:01:22 [main] INFO  utils.LoggerUtils - Finished test: Data driven login validation
+2026-07-22 23:01:22 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 23:01:23 [main] INFO  utils.LoggerUtils - ExtentReports flushed and reports generated
+2026-07-22 23:01:23 [main] INFO  utils.LoggerUtils - ExtentReports instance initialized
+2026-07-22 23:01:26 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 23:01:26 [main] INFO  utils.LoggerUtils - Starting test: Valid login should navigate to employee listing
+2026-07-22 23:01:26 [main] INFO  utils.LoggerUtils - Video recording started for test: Valid login should navigate to employee listing
+2026-07-22 23:01:27 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:01:28 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_230127_817.png
+2026-07-22 23:01:28 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_230128_454.png
+2026-07-22 23:01:28 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:01:28 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_230128_724.png
+2026-07-22 23:01:29 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_230129_335.png
+2026-07-22 23:01:29 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:01:29 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_230129_622.png
+2026-07-22 23:01:30 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_230130_377.png
+2026-07-22 23:01:30 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 23:01:30 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_230130_807.png
+2026-07-22 23:01:33 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 23:01:34 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:01:34 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_230134_485.png
+2026-07-22 23:01:35 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_230135_054.png
+2026-07-22 23:01:35 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:01:35 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_230135_240.png
+2026-07-22 23:01:36 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_230135_936.png
+2026-07-22 23:01:36 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_click_login_20260722_230136_131.png
+2026-07-22 23:01:46 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 23:01:46 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_230146_509.png
+2026-07-22 23:01:48 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 23:01:48 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_submit_20260722_230148_560.png
+2026-07-22 23:01:49 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Valid_login_should_navigate_to_employee_listing_PASS_20260722_230149_085.png
+2026-07-22 23:01:49 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 23:01:49 [main] INFO  utils.LoggerUtils - Finished test: Valid login should navigate to employee listing
+2026-07-22 23:01:50 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 23:01:52 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 23:01:52 [main] INFO  utils.LoggerUtils - Starting test: Invalid login should display error message
+2026-07-22 23:01:52 [main] INFO  utils.LoggerUtils - Video recording started for test: Invalid login should display error message
+2026-07-22 23:01:52 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:01:53 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_230152_912.png
+2026-07-22 23:01:53 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_230153_483.png
+2026-07-22 23:01:53 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:01:53 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_230153_715.png
+2026-07-22 23:01:54 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_230154_112.png
+2026-07-22 23:01:54 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_click_login_invalid_20260722_230154_280.png
+2026-07-22 23:02:04 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 23:02:04 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_230204_600.png
+2026-07-22 23:02:07 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 23:02:07 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_submit_invalid_20260722_230207_471.png
+2026-07-22 23:02:08 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Invalid_login_should_display_error_message_PASS_20260722_230208_100.png
+2026-07-22 23:02:08 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 23:02:08 [main] INFO  utils.LoggerUtils - Finished test: Invalid login should display error message
+2026-07-22 23:02:09 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 23:02:09 [main] INFO  utils.LoggerUtils - ExtentReports flushed and reports generated
+2026-07-22 23:14:22 [main] INFO  utils.LoggerUtils - ExtentReports instance initialized
+2026-07-22 23:14:28 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 23:14:28 [main] INFO  utils.LoggerUtils - Starting test: Data driven login validation
+2026-07-22 23:14:28 [main] INFO  utils.LoggerUtils - Video recording started for test: Data driven login validation
+2026-07-22 23:14:30 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC01_20260722_231430_133.png
+2026-07-22 23:14:31 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:14:31 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_231431_707.png
+2026-07-22 23:14:32 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_231432_376.png
+2026-07-22 23:14:32 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:14:32 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_231432_625.png
+2026-07-22 23:14:33 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_231433_025.png
+2026-07-22 23:14:33 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:14:33 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_231433_292.png
+2026-07-22 23:14:33 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_231433_675.png
+2026-07-22 23:14:33 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 23:14:34 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_231433_975.png
+2026-07-22 23:14:36 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 23:14:37 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:14:37 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_231437_444.png
+2026-07-22 23:14:38 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_231438_190.png
+2026-07-22 23:14:38 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:14:38 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_231438_418.png
+2026-07-22 23:14:38 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_231438_812.png
+2026-07-22 23:14:49 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 23:14:49 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_231449_170.png
+2026-07-22 23:14:51 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 23:14:51 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC01_20260722_231451_176.png
+2026-07-22 23:14:52 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC02_20260722_231452_477.png
+2026-07-22 23:14:52 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:14:52 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_231452_728.png
+2026-07-22 23:14:53 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_231453_159.png
+2026-07-22 23:14:53 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:14:53 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_231453_371.png
+2026-07-22 23:14:53 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_231453_771.png
+2026-07-22 23:15:04 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 23:15:04 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_231504_043.png
+2026-07-22 23:15:05 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 23:15:06 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC02_20260722_231505_971.png
+2026-07-22 23:15:07 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC03_20260722_231507_599.png
+2026-07-22 23:15:07 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:15:07 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_231507_813.png
+2026-07-22 23:15:08 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_231508_247.png
+2026-07-22 23:15:08 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:15:08 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_231508_487.png
+2026-07-22 23:15:09 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_231508_853.png
+2026-07-22 23:15:19 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 23:15:19 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_231519_148.png
+2026-07-22 23:15:20 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 23:15:20 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC03_20260722_231520_571.png
+2026-07-22 23:15:22 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC04_20260722_231522_303.png
+2026-07-22 23:15:22 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:15:22 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_231522_572.png
+2026-07-22 23:15:23 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_231522_922.png
+2026-07-22 23:15:23 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:15:23 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_231523_128.png
+2026-07-22 23:15:23 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_231523_475.png
+2026-07-22 23:15:33 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 23:15:33 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_231533_742.png
+2026-07-22 23:15:33 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 23:15:34 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC04_20260722_231533_970.png
+2026-07-22 23:15:35 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC05_20260722_231535_302.png
+2026-07-22 23:15:35 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:15:35 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_231535_527.png
+2026-07-22 23:15:36 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_231535_917.png
+2026-07-22 23:15:36 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:15:36 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_231536_135.png
+2026-07-22 23:15:36 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_231536_663.png
+2026-07-22 23:15:46 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 23:15:47 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_231546_997.png
+2026-07-22 23:15:47 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 23:15:47 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC05_20260722_231547_221.png
+2026-07-22 23:15:49 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC05_20260722_231549_052.png
+2026-07-22 23:15:49 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:15:49 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_231549_286.png
+2026-07-22 23:15:49 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_231549_700.png
+2026-07-22 23:15:49 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:15:50 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_231549_908.png
+2026-07-22 23:15:50 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_231550_293.png
+2026-07-22 23:16:00 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 23:16:00 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_231600_625.png
+2026-07-22 23:16:00 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 23:16:01 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC05_20260722_231600_839.png
+2026-07-22 23:16:01 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Data_driven_login_validation_PASS_20260722_231601_289.png
+2026-07-22 23:16:02 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 23:16:02 [main] INFO  utils.LoggerUtils - Finished test: Data driven login validation
+2026-07-22 23:16:03 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 23:16:03 [main] INFO  utils.LoggerUtils - ExtentReports flushed and reports generated
+2026-07-22 23:16:03 [main] INFO  utils.LoggerUtils - ExtentReports instance initialized
+2026-07-22 23:16:06 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 23:16:06 [main] INFO  utils.LoggerUtils - Starting test: Valid login should navigate to employee listing
+2026-07-22 23:16:06 [main] INFO  utils.LoggerUtils - Video recording started for test: Valid login should navigate to employee listing
+2026-07-22 23:16:08 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:16:08 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_231608_061.png
+2026-07-22 23:16:08 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_231608_616.png
+2026-07-22 23:16:08 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:16:08 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_231608_841.png
+2026-07-22 23:16:09 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_231609_250.png
+2026-07-22 23:16:09 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:16:09 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_231609_436.png
+2026-07-22 23:16:10 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_231609_873.png
+2026-07-22 23:16:10 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 23:16:10 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_231610_190.png
+2026-07-22 23:16:12 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 23:16:13 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:16:13 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_231613_601.png
+2026-07-22 23:16:14 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_231614_184.png
+2026-07-22 23:16:14 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:16:14 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_231614_393.png
+2026-07-22 23:16:14 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_231614_801.png
+2026-07-22 23:16:15 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_click_login_20260722_231614_986.png
+2026-07-22 23:16:25 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 23:16:25 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_231625_308.png
+2026-07-22 23:16:27 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 23:16:27 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_submit_20260722_231627_484.png
+2026-07-22 23:16:28 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Valid_login_should_navigate_to_employee_listing_PASS_20260722_231627_960.png
+2026-07-22 23:16:28 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 23:16:28 [main] INFO  utils.LoggerUtils - Finished test: Valid login should navigate to employee listing
+2026-07-22 23:16:28 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 23:16:31 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 23:16:31 [main] INFO  utils.LoggerUtils - Starting test: Invalid login should display error message
+2026-07-22 23:16:31 [main] INFO  utils.LoggerUtils - Video recording started for test: Invalid login should display error message
+2026-07-22 23:16:32 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:16:32 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_231632_187.png
+2026-07-22 23:16:33 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_231632_970.png
+2026-07-22 23:16:33 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:16:33 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_231633_202.png
+2026-07-22 23:16:33 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_231633_668.png
+2026-07-22 23:16:34 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_click_login_invalid_20260722_231633_869.png
+2026-07-22 23:16:44 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 23:16:44 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_231644_186.png
+2026-07-22 23:16:46 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 23:16:46 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_submit_invalid_20260722_231646_282.png
+2026-07-22 23:16:47 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Invalid_login_should_display_error_message_PASS_20260722_231646_963.png
+2026-07-22 23:16:47 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 23:16:47 [main] INFO  utils.LoggerUtils - Finished test: Invalid login should display error message
+2026-07-22 23:16:48 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 23:16:48 [main] INFO  utils.LoggerUtils - ExtentReports flushed and reports generated
+2026-07-22 23:31:41 [main] INFO  utils.LoggerUtils - ExtentReports instance initialized
+2026-07-22 23:31:52 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 23:31:52 [main] INFO  utils.LoggerUtils - Starting test: Data driven login validation
+2026-07-22 23:31:56 [main] INFO  utils.LoggerUtils - Video recording started for test: Data driven login validation
+2026-07-22 23:32:01 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC01_20260722_233201_750.png
+2026-07-22 23:32:04 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:32:04 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_233204_594.png
+2026-07-22 23:32:05 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_233205_312.png
+2026-07-22 23:32:05 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:32:05 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_233205_698.png
+2026-07-22 23:32:07 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_233207_079.png
+2026-07-22 23:32:07 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:32:07 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_233207_505.png
+2026-07-22 23:32:08 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_233208_652.png
+2026-07-22 23:32:09 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 23:32:09 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_233209_437.png
+2026-07-22 23:32:15 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 23:32:18 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:32:18 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_233218_439.png
+2026-07-22 23:32:19 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_233219_350.png
+2026-07-22 23:32:19 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:32:20 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_233219_878.png
+2026-07-22 23:32:20 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_233220_594.png
+2026-07-22 23:32:31 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 23:32:32 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_233231_363.png
+2026-07-22 23:32:39 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 23:32:39 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC01_20260722_233239_225.png
+2026-07-22 23:32:43 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC02_20260722_233243_375.png
+2026-07-22 23:32:43 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:32:43 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_233243_695.png
+2026-07-22 23:32:44 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_233244_420.png
+2026-07-22 23:32:44 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:32:45 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_233244_843.png
+2026-07-22 23:32:46 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_233245_783.png
+2026-07-22 23:32:56 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 23:32:56 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_233256_214.png
+2026-07-22 23:32:58 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 23:32:59 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC02_20260722_233258_707.png
+2026-07-22 23:33:00 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC03_20260722_233300_775.png
+2026-07-22 23:33:01 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:33:01 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_233301_076.png
+2026-07-22 23:33:01 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_233301_634.png
+2026-07-22 23:33:02 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:33:02 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_233302_051.png
+2026-07-22 23:33:02 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_233302_603.png
+2026-07-22 23:33:12 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 23:33:13 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_233312_978.png
+2026-07-22 23:33:15 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 23:33:16 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC03_20260722_233315_396.png
+2026-07-22 23:33:19 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC04_20260722_233318_835.png
+2026-07-22 23:33:19 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:33:19 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_233319_310.png
+2026-07-22 23:33:21 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_233320_534.png
+2026-07-22 23:33:21 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:33:22 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_233321_944.png
+2026-07-22 23:33:23 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_233322_799.png
+2026-07-22 23:33:33 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 23:33:33 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_233333_350.png
+2026-07-22 23:33:33 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 23:33:34 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC04_20260722_233333_764.png
+2026-07-22 23:33:36 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC05_20260722_233336_489.png
+2026-07-22 23:33:36 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:33:37 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_233336_849.png
+2026-07-22 23:33:37 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_233337_704.png
+2026-07-22 23:33:38 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:33:38 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_233338_038.png
+2026-07-22 23:33:39 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_233338_839.png
+2026-07-22 23:33:49 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 23:33:49 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_233349_276.png
+2026-07-22 23:33:50 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 23:33:50 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC05_20260722_233350_162.png
+2026-07-22 23:33:54 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_login_TC05_20260722_233354_008.png
+2026-07-22 23:33:54 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:33:55 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_233354_724.png
+2026-07-22 23:33:56 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_233356_013.png
+2026-07-22 23:33:56 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:33:56 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_233356_615.png
+2026-07-22 23:33:58 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_233358_299.png
+2026-07-22 23:34:09 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 23:34:09 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_233409_161.png
+2026-07-22 23:34:09 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 23:34:10 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_TC05_20260722_233409_825.png
+2026-07-22 23:34:11 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Data_driven_login_validation_PASS_20260722_233411_063.png
+2026-07-22 23:34:17 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 23:34:17 [main] INFO  utils.LoggerUtils - Finished test: Data driven login validation
+2026-07-22 23:34:22 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 23:34:26 [main] INFO  utils.LoggerUtils - ExtentReports flushed and reports generated
+2026-07-22 23:34:26 [main] INFO  utils.LoggerUtils - ExtentReports instance initialized
+2026-07-22 23:34:37 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 23:34:37 [main] INFO  utils.LoggerUtils - Starting test: Valid login should navigate to employee listing
+2026-07-22 23:34:38 [main] INFO  utils.LoggerUtils - Video recording started for test: Valid login should navigate to employee listing
+2026-07-22 23:34:41 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:34:41 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_233441_626.png
+2026-07-22 23:34:42 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_233442_714.png
+2026-07-22 23:34:43 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:34:43 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_233443_143.png
+2026-07-22 23:34:44 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_233443_974.png
+2026-07-22 23:34:44 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:34:44 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_233444_283.png
+2026-07-22 23:34:45 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_233444_882.png
+2026-07-22 23:34:45 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 23:34:45 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_233445_351.png
+2026-07-22 23:34:48 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 23:34:50 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:34:51 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_233450_921.png
+2026-07-22 23:34:51 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_233451_617.png
+2026-07-22 23:34:51 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:34:51 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_233451_851.png
+2026-07-22 23:34:52 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_233452_683.png
+2026-07-22 23:34:53 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_click_login_20260722_233452_955.png
+2026-07-22 23:35:03 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 23:35:03 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_233503_542.png
+2026-07-22 23:35:08 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 23:35:09 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_submit_20260722_233508_720.png
+2026-07-22 23:35:09 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Valid_login_should_navigate_to_employee_listing_PASS_20260722_233509_468.png
+2026-07-22 23:35:09 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 23:35:09 [main] INFO  utils.LoggerUtils - Finished test: Valid login should navigate to employee listing
+2026-07-22 23:35:11 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 23:35:16 [main] INFO  utils.LoggerUtils - Navigated to http://localhost:8080
+2026-07-22 23:35:16 [main] INFO  utils.LoggerUtils - Starting test: Invalid login should display error message
+2026-07-22 23:35:16 [main] INFO  utils.LoggerUtils - Video recording started for test: Invalid login should display error message
+2026-07-22 23:35:16 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:35:17 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_233516_774.png
+2026-07-22 23:35:18 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_233518_282.png
+2026-07-22 23:35:18 [main] INFO  utils.LoggerUtils - Typing into element for step: type
+2026-07-22 23:35:18 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_before_type_20260722_233518_639.png
+2026-07-22 23:35:19 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\type_after_type_20260722_233519_236.png
+2026-07-22 23:35:19 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\before_click_login_invalid_20260722_233519_470.png
+2026-07-22 23:35:29 [main] INFO  utils.LoggerUtils - Clicking element for step: click
+2026-07-22 23:35:29 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\click_before_click_20260722_233529_770.png
+2026-07-22 23:35:32 [main] INFO  utils.LoggerUtils - Clicked element for step: click
+2026-07-22 23:35:32 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\after_login_submit_invalid_20260722_233532_381.png
+2026-07-22 23:35:33 [main] INFO  utils.LoggerUtils - Saved screenshot: C:\laragon\www\Tugas_Besar_PemWeb\selenium-java17\.\test-output\screenshots\Invalid_login_should_display_error_message_PASS_20260722_233533_108.png
+2026-07-22 23:35:33 [main] INFO  utils.LoggerUtils - Video recording stopped
+2026-07-22 23:35:33 [main] INFO  utils.LoggerUtils - Finished test: Invalid login should display error message
+2026-07-22 23:35:34 [main] INFO  utils.LoggerUtils - WebDriver instance closed
+2026-07-22 23:35:34 [main] INFO  utils.LoggerUtils - ExtentReports flushed and reports generated

@@ -1,0 +1,7 @@
+TestCaseID,Email,Password,ExpectedMessage,Scenario
+TC01,admin@example.com,admin123,Dashboard,Valid login navigates to dashboard
+TC02,admin@example.com,wrongpass,Email atau password salah,Invalid password shows error
+TC03,wronguser@example.com,admin123,Email atau password salah,Invalid username shows error
+TC04,,admin123,Required,Empty email shows error
+TC05,admin@example.com,,Required,Empty password shows error
+TC05,Admin,,Required,Empty password shows error
